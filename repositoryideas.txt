@@ -1,0 +1,9 @@
+Repository Design Improvement Ideas:
+
+1. Add structured README sections.
+2. Add project banner image.
+3. Create proper folder structure.
+4. Use meaningful commit messages.
+5. Add CONTRIBUTING.md file.
+6. Add LICENSE file.
+7. Add GitHub badges.
